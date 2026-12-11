@@ -1,6 +1,6 @@
 # UC-SHP-004 — HOWTO: Weight on Packing Slip
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0001518
+@BABOK Related: UC-SHP-004, BR-SHP-001
 Status: Imported (new / open) — needs review
 Module: ksf_FA_Shipping
 Imported as: Use Case (Mantis type: HOWTO)
@@ -19,7 +19,7 @@ See post - modifications to some core modules.
 
 ## Relationships
 
-**Parent:** _none (root requirement)_
+**Parent:** `ksf_FA_Shipping/ProjectDcs/BR-SHP-001-print-shipping-label.md`
 
 **Children:** _none_
 

@@ -26,6 +26,10 @@ Could modify report 117 which prints Delivery Notes, Packing Slips.
 
 ## Relationships
 
+**Tests:** UAT-SHP-002, UAT-SHP-003, UAT-SHP-004, UAT-SHP-005
+
+**Use Cases:** `ksf_FA_Shipping/ProjectDcs/UC-SHP-002-shipping-tracker.md`, `ksf_FA_Shipping/ProjectDcs/UC-SHP-003-purchase-order-enhancement-shipping-tracker.md`, `ksf_FA_Shipping/ProjectDcs/UC-SHP-004-howto-weight-on-packing-slip.md`, `ksf_FA_Shipping/ProjectDcs/UC-SHP-005-shipping-tracker-link-in-invoice.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

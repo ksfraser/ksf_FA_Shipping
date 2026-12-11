@@ -1,6 +1,6 @@
 # UC-SHP-002 — Shipping Tracker
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000027
+@BABOK Related: UC-SHP-002, BR-SHP-001
 Status: Imported (new / open) — needs review
 Module: ksf_FA_Shipping
 Imported as: Use Case (Mantis type: IDEA)
@@ -55,7 +55,7 @@ To build a purely shipment tracker in SuiteCRM would be simple. To associate a s
 
 ## Relationships
 
-**Parent:** _none (root requirement)_
+**Parent:** `ksf_FA_Shipping/ProjectDcs/BR-SHP-001-print-shipping-label.md`
 
 **Children:** `ksf_FA_Shipping/ProjectDcs/UC-SHP-005-shipping-tracker-link-in-invoice.md` ([#0003203](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=3203))
 

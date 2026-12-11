@@ -1,6 +1,6 @@
 # UC-SHP-003 — Purchase Order enhancement - Shipping Tracker
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000048
+@BABOK Related: UC-SHP-003, BR-SHP-001
 Status: Imported (new / open) — needs review
 Module: ksf_FA_Shipping
 Imported as: Use Case (Mantis type: IDEA)
@@ -39,7 +39,7 @@ Is there anywhere in Suite that this would fit?
 
 ## Relationships
 
-**Parent:** _none (root requirement)_
+**Parent:** `ksf_FA_Shipping/ProjectDcs/BR-SHP-001-print-shipping-label.md`
 
 **Children:** _none_
 

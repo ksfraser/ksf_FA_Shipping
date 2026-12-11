@@ -1,6 +1,6 @@
 # UC-SHP-005 — Shipping Tracker - Link in Invoice
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0003203
+@BABOK Related: UC-SHP-005, BR-SHP-001
 Status: Imported (new / open) — needs review
 Module: ksf_FA_Shipping
 Imported as: Use Case (Mantis type: IDEA)
@@ -19,7 +19,7 @@ Make the link a QR code so they can scan it too...
 
 ## Relationships
 
-**Parent:** `ksf_FA_Shipping/ProjectDcs/UC-SHP-002-shipping-tracker.md` ([#0000027](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=27))
+**Parent:** `ksf_FA_Shipping/ProjectDcs/BR-SHP-001-print-shipping-label.md`
 
 **Children:** _none_
 
